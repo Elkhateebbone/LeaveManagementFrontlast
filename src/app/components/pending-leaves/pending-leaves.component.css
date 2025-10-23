@@ -1,0 +1,29 @@
+.container {
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  color: #343a40;
+  font-weight: 600;
+}
+
+.table-responsive {
+  border: 1px solid #dee2e6;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table th, .table td {
+  vertical-align: middle;
+  text-align: center;
+}
+
+button.btn-sm {
+  min-width: 80px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+button.btn-sm:hover {
+  transform: scale(1.05);
+}

@@ -30,6 +30,7 @@
             "scripts": []
           },
           "configurations": {
+             
             "production": {
               "budgets": [
                 {
@@ -43,6 +44,12 @@
                   "maximumError": "4kb"
                 }
               ],
+                "fileReplacements": [
+                    {
+                      "replace": "src/environments/environment.ts",
+                      "with": "src/environments/environment.production.ts"
+                    }
+                  ],
               "outputHashing": "all"
             },
             "development": {
@@ -78,18 +85,27 @@
               "zone.js",
               "zone.js/testing"
             ],
+             "fileReplacements": [
+                            {
+                              "replace": "src/environments/environment.ts",
+                              "with": "src/environments/environment.development.ts"
+                            }],
             "tsConfig": "tsconfig.spec.json",
             "assets": [
               "src/favicon.ico",
               "src/assets"
             ],
             "styles": [
-              "src/styles.css"
+            "node_modules/bootstrap/dist/css/bootstrap.min.css",
+            "src/styles.css"
             ],
             "scripts": []
           }
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "d32bb0a3-33f8-419d-affe-5b269889fe32"
   }
 }
